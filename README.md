@@ -3,6 +3,7 @@
 [![GitHub clones since tracking began](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/semantic-segmentation-for-autonomous-driving/clones.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/semantic-segmentation-for-autonomous-driving)
 [![Unique cloners over 14 days](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/semantic-segmentation-for-autonomous-driving/cloners.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/semantic-segmentation-for-autonomous-driving)
 [![Repository views since tracking began](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/semantic-segmentation-for-autonomous-driving/views.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/semantic-segmentation-for-autonomous-driving)
+[![I used this research](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/semantic-segmentation-for-autonomous-driving/used.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/issues/1#issuecomment-7968586874 "Add a public thumbs-up reaction to this project's comment")
 
 ![Teaser figure](assets/teaser.png)
 
