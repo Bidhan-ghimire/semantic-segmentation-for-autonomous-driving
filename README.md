@@ -1,5 +1,9 @@
 # Semantic Segmentation for Autonomous Driving
 
+[![GitHub clones since tracking began](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/semantic-segmentation-for-autonomous-driving/clones.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/semantic-segmentation-for-autonomous-driving)
+[![Unique cloners over 14 days](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/semantic-segmentation-for-autonomous-driving/cloners.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/semantic-segmentation-for-autonomous-driving)
+[![Repository views since tracking began](https://raw.githubusercontent.com/Bidhan-ghimire/Bidhan-ghimire/engagement/semantic-segmentation-for-autonomous-driving/views.svg)](https://github.com/Bidhan-ghimire/Bidhan-ghimire/tree/engagement/semantic-segmentation-for-autonomous-driving)
+
 ![Teaser figure](assets/teaser.png)
 
 This repository contains semantic segmentation experiments using **DeepLabV3+** (TensorFlow/Keras) with **ResNet18** and **ResNet50** backbones. The notebooks cover training and evaluation on **CamVid** and **Cityscapes**.
